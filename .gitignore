@@ -1,0 +1,17 @@
+# Build output
+build/
+cmake-build-*/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Claude Code
+.claude/
